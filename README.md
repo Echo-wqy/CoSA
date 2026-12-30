@@ -1,3 +1,3 @@
-# Whiten
+# CoSA
 
-Project page for *Whiten: Adapting Foundation Models for Imagery-Based Brain–Computer Interfaces*.
+Project page for *CoSA: Covariance-Based Statistical Adaptation for EEG Foundation Models in Imagery Decoding*.
